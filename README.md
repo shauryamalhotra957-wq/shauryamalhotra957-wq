@@ -98,9 +98,9 @@ currently: Building practical tools and experimenting across Python, Rust, TypeS
 
 ## 🚀 Featured Projects
 
-| Project | Description | Language | Link |
+| Project | Description | Language | Status / Link |
 | :--- | :--- | :--- | :--- |
-| **codechef-clipboard-unlock** | Browser extension to restore clipboard access on CodeChef | `JavaScript` | [View Repo →](https://github.com/shauryamalhotra957-wq/codechef-clipboard-unlock) |
+| **codechef-clipboard-unlock** | Browser extension to restore clipboard access on CodeChef | `JavaScript` | Private repo |
 | **shauryamalhotra957-wq** | Developer profile README, stats dashboard, and portfolio hub | `Markdown` | [View Repo →](https://github.com/shauryamalhotra957-wq/shauryamalhotra957-wq) |
 
 > 🔍 Browse more work on my [GitHub Repositories](https://github.com/shauryamalhotra957-wq?tab=repositories) page.
