@@ -1,196 +1,151 @@
 <p align="center">
-  <img src="./assets/profile-command-center.svg" width="100%" alt="Shaurya Malhotra engineering command center" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Hey%2C+I'm+Shaurya+%F0%9F%91%8B;I+build+things+that+actually+work." alt="Typing SVG" />
 </p>
 
-<div align="center">
-
-[![Live portfolio](https://img.shields.io/badge/LIVE_PORTFOLIO-OPEN-0891b2?style=for-the-badge&logo=vercel)](https://shaurya-malhotra-site.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaurya-malhotra-048555367/)
-[![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shauryamalhotra957@gmail.com)
-[![Profile views](https://komarev.com/ghpvc/?username=shauryamalhotra957-wq&label=PROFILE+SCANS&color=10b981&style=for-the-badge)](https://github.com/shauryamalhotra957-wq)
-
-</div>
-
-## Live Engineering Telemetry
+<h1 align="center">👋 Shaurya Malhotra</h1>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shauryamalhotra957-wq&theme=github_dark" alt="GitHub contribution profile details" />
+  <strong>CS Undergrad • Builder • Tinkerer</strong><br />
+  <sub>AI models → embedded systems → full-stack apps → whatever's interesting next</sub>
 </p>
-
-<table>
-<tr>
-<td width="50%">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shauryamalhotra957-wq&theme=github_dark" alt="GitHub account statistics" />
-</td>
-<td width="50%">
-  <img width="100%" src="https://streak-stats.demolab.com?user=shauryamalhotra957-wq&theme=github-dark-blue&hide_border=true&background=0D1117&ring=35F2A6&fire=42E8FF&currStreakLabel=35F2A6" alt="GitHub contribution streak" />
-</td>
-</tr>
-<tr>
-<td width="50%">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shauryamalhotra957-wq&theme=github_dark" alt="Repositories per language" />
-</td>
-<td width="50%">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shauryamalhotra957-wq&theme=github_dark" alt="Most used commit languages" />
-</td>
-</tr>
-</table>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shauryamalhotra957-wq&bg_color=0d1117&color=7ee7f2&line=35f2a6&point=f2fbff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+  <a href="https://linkedin.com/in/shauryamalhotra957">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shauryamalhotra957@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/shauryamalhotra957-wq?tab=followers">
+    <img src="https://img.shields.io/github/followers/shauryamalhotra957-wq?style=for-the-badge&color=70A5FD&logo=github" alt="GitHub Followers" />
+  </a>
+  <a href="https://github.com/shauryamalhotra957-wq/shauryamalhotra957-wq/stargazers">
+    <img src="https://img.shields.io/github/stars/shauryamalhotra957-wq/shauryamalhotra957-wq?style=for-the-badge&color=BF91F3&logo=github" alt="Profile Stars" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=shauryamalhotra957-wq&style=for-the-badge&color=blueviolet" alt="Profile Views" />
 </p>
 
-### Technology Matrix
+---
+
+## 📑 Table of Contents
+
+- [About Me](#-about-me)
+- [Focus Areas](#-focus-areas)
+- [Tech Stack](#-tech-stack)
+- [Featured Projects](#-featured-projects)
+- [GitHub Analytics](#-github-analytics)
+- [Trophies & Highlights](#-trophies--highlights)
+- [Connect](#-connect)
+
+---
+
+## 🧑‍💻 About Me
+
+I'm **Shaurya Malhotra**, a Computer Science undergraduate who enjoys moving across the stack—from training and inspecting machine learning models to writing low-level systems code, tinkering with embedded hardware, and shipping full-stack applications.
+
+```yaml
+role: CS Undergrad & Software Builder
+interests:
+  - Applied AI & Computer Vision
+  - Embedded Systems & Hardware Control
+  - Full-Stack Web & Cross-Platform Apps
+  - Developer Tooling & Systems Programming
+currently: Building practical tools and experimenting across Python, Rust, TypeScript, and C++
+```
+
+---
+
+## 🎯 Focus Areas
+
+| Domain | What I Build & Explore | Core Tools |
+| :--- | :--- | :--- |
+| 🤖 **AI & Computer Vision** | Model experimentation, local inference workflows, and real-time vision pipelines | `PyTorch`, `OpenCV`, `Python` |
+| 🌐 **Full-Stack & Mobile** | Responsive web apps, API backends, and cross-platform mobile interfaces | `TypeScript`, `React`, `Next.js`, `FastAPI`, `Flutter` |
+| ⚙️ **Systems & Embedded** | Native performance-critical utilities, OOP/systems code, and hardware tinkering | `Rust`, `C++`, `Arduino`, `Linux` |
+| 🛠️ **Developer Tooling** | Browser extensions, automation scripts, and containerized dev environments | `JavaScript`, `Docker`, `Git` |
+
+---
+
+## ⚡ Tech Stack
+
+### Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,fastapi,js,ts,react,vite,threejs,nodejs,cpp,c,arduino,dart,git,github,docker,linux,vscode&perline=10&theme=dark" alt="Technology icons" />
+  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/-Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+### Frameworks, Libraries & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
 
-## Engineering Thesis
+## 🚀 Featured Projects
 
-```text
-Sense real-world signals -> reason with transparent logic -> ship usable interfaces -> test the system.
-```
+| Project | Description | Language | Status / Link |
+| :--- | :--- | :--- | :--- |
+| **codechef-clipboard-unlock** | Browser extension to restore clipboard access on CodeChef | `JavaScript` | Private repo |
+| **shauryamalhotra957-wq** | Developer profile README, stats dashboard, and portfolio hub | `Markdown` | [View Repo →](https://github.com/shauryamalhotra957-wq/shauryamalhotra957-wq) |
 
-I am a Computer Engineering undergraduate at Thapar Institute of Engineering and Technology focused on applied AI, embedded intelligence, automotive HMI, computer vision, and product-grade software systems.
-
-The common thread across my projects is simple: **make intelligent systems inspectable, useful, and resilient enough to demo under real constraints.**
-
----
-
-## Featured Systems
-
-| Project | System Type | What It Shows | Proof |
-| --- | --- | --- | --- |
-| [Aegis Atlas](https://github.com/shauryamalhotra957-wq/aegis-atlas) | Disaster response simulator | Offline-first risk modeling, equity-aware resource planning, exportable incident briefs. | [Live demo](https://shauryamalhotra957-wq.github.io/aegis-atlas/) - CI - Pages deploy - visual QA |
-| [Terra Sentinel](https://github.com/shauryamalhotra957-wq/terra-sentinel) | Humanitarian command center | Lifeline status, district risk, public warning drafts, resource allocation, coverage metrics. | CI - coverage - security audit - Pages deploy - desktop/mobile QA |
-| [HELIX Command](https://github.com/shauryamalhotra957-wq/helix-command) | Digital twin simulator | 3D city operations, incident planning, policy comparison, recovery forecasting. | React - TypeScript - Three.js - Vitest |
-| [JARVIS](https://github.com/shauryamalhotra957-wq/jarvis) | Futuristic assistant UI | Three.js Earth, satellite targeting, command parsing, local assistant core, responsive visuals. | Tests - build validation - verified screenshots |
-| [GPT From Scratch Pro](https://github.com/shauryamalhotra957-wq/gpt-from-scratch-pro) | ML engineering project | Decoder-only Transformer, tokenizers, training loop, checkpoints, CLI, evaluation. | Pytest - Ruff - GitHub Actions |
-| [NewsCred RAG](https://github.com/shauryamalhotra957-wq/newscred-rag) | Verification platform | Source scoring, claim extraction, local evidence retrieval, explainable verdicts. | Node tests - threat model - RAG docs |
-| [AI Lecture Note Taker](https://github.com/shauryamalhotra957-wq/ai-lecture-note-taker) | FastAPI study tool | Transcript analysis, clean notes, concepts, quizzes, study guides, Markdown exports. | Pytest CI on Python 3.11 and 3.12 |
-| [AI Highlight Reel Maker](https://github.com/shauryamalhotra957-wq/ai-highlight-reel-maker) | Media automation tool | FFmpeg workflow, highlight scoring, captions, titles, edit decision lists. | Pytest CI on Python 3.11 and 3.12 |
+> 🔍 Browse more work on my [GitHub Repositories](https://github.com/shauryamalhotra957-wq?tab=repositories) page.
 
 ---
 
-## Additional Engineering Repositories
+## 📊 GitHub Analytics
 
-| Project | Focus |
-| --- | --- |
-| [Aegis Earth](https://github.com/shauryamalhotra957-wq/aegis-earth) | Public-good disaster resilience command center with risk scoring, resource optimization, and a pitch deck. |
-| [EcoConnect Vision](https://github.com/shauryamalhotra957-wq/EcoConnect-Vision) | Computer vision waste classifier using OpenCV motion isolation and a MobileNetV2 Keras model. |
-| [Obstacle Avoiding Car](https://github.com/shauryamalhotra957-wq/Obstacle-Avoiding-Car) | Arduino robot car with ultrasonic sensing, median filtering, servo scanning, and turn verification. |
-| [AutoFlora](https://github.com/shauryamalhotra957-wq/AutoFlora-An-IoT-Framework-for-Urban-Roadside-Plantation) | Smart roadside irrigation controller with soil, tank, flow, and weather-aware pump logic. |
-| [Bank Customer Churn Prediction](https://github.com/shauryamalhotra957-wq/bank-customer-churn-prediction) | ML pipeline for feature engineering, model comparison, churn metrics, and saved predictions. |
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shauryamalhotra957-wq&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shauryamalhotra957-wq&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170" alt="Top Languages" />
+</p>
 
----
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=shauryamalhotra957-wq&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+</p>
 
-## Build Tracks
-
-<table>
-<tr>
-<td width="33%">
-
-### AI Systems
-
-- RAG and verification flows
-- Computer vision prototypes
-- Local deterministic AI engines
-- Model training and evaluation tooling
-
-</td>
-<td width="33%">
-
-### Command Interfaces
-
-- Disaster response dashboards
-- Digital twins and simulations
-- Operator cockpit design
-- Exportable decision briefs
-
-</td>
-<td width="33%">
-
-### Embedded + Automotive
-
-- Sensor-driven automation
-- Human-machine interaction
-- Edge AI concepts
-- Automotive intelligence research
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shauryamalhotra957-wq&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae" alt="Activity Graph" />
+</p>
 
 ---
 
-## Technical Stack
+## 🏆 Trophies & Highlights
 
-| Area | Tools |
-| --- | --- |
-| Languages | Python, C, C++, JavaScript, TypeScript, Dart |
-| AI / ML | PyTorch, TensorFlow, OpenCV, RAG pipelines, local inference logic |
-| Frontend | React, Vite, Three.js, responsive UI systems |
-| Backend | FastAPI, Node.js, local APIs, secure upload flows |
-| Testing | Pytest, Vitest, Node test runner, Ruff, oxlint, Playwright visual QA |
-| Hardware | Arduino, sensors, actuators, IoT prototyping, embedded concepts |
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shauryamalhotra957-wq&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies" />
+</p>
 
 ---
 
-## Engineering Standards
+## 🤝 Connect
 
-```cpp
-class EngineeringStandard {
-public:
-    string design = "Clear interface, clear hierarchy, clear user outcome.";
-    string build = "Small enough to inspect, strong enough to demo.";
-    string quality = "Tests, docs, security notes, and repeatable verification.";
-    string ambition = "AI systems that survive outside the notebook.";
-};
-```
+- **GitHub:** [@shauryamalhotra957-wq](https://github.com/shauryamalhotra957-wq)
+- **LinkedIn:** [linkedin.com/in/shauryamalhotra957](https://linkedin.com/in/shauryamalhotra957)
+- **Email:** [shauryamalhotra957@gmail.com](mailto:shauryamalhotra957@gmail.com)
 
-What I try to prove in every serious repo:
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+</p>
 
-- The project has a real user flow, not just code fragments.
-- The logic is explainable and test-covered.
-- The README tells a judge, recruiter, or teammate what matters fast.
-- The design feels intentional on desktop and mobile.
-- The next engineering step is documented.
+<p align="center">
+  <sub>Profile links and image accessibility are verified automatically in CI with <code>node scripts/check-profile.mjs</code>.</sub>
+</p>
 
-Profile integrity is checked in CI with `node scripts/check-profile.mjs`. The check catches missing local targets, repository-escaping paths, insecure remote URLs, and images without meaningful alternative text.
-
----
-
-## Current Direction
-
-```mermaid
-flowchart LR
-    A["Raw signal"] --> B["Model or rules engine"]
-    B --> C["Decision intelligence"]
-    C --> D["Human-facing interface"]
-    D --> E["Tested, documented system"]
-```
-
-I am especially interested in neuro-adaptive vehicle interfaces, applied AI for physical-world systems, crisis-response simulations, verification tooling, and portfolio-grade products that can become production-grade with the right data, governance, and deployment path.
-
----
-
-## Product Experience Standard
-
-Every interface in this portfolio follows a shared experience baseline: decisive visual hierarchy, calm bento-style composition, one purposeful accent color, keyboard-visible focus, touch-friendly controls, responsive layouts, and motion that explains state instead of decorating it. Each product then adapts that baseline to its own domain rather than wearing a generic template.
-
-The visual research draws on contemporary product work from [Dribbble's UI/UX collection](https://dribbble.com/tags/ui-ux-design), while the implementations, information architecture, interaction states, and accessibility decisions are original to these projects.
-
----
-
-## Contact
-
-<div align="center">
-
-**Open to:** applied AI projects, embedded systems work, automotive HMI research, product engineering collaborations, and serious internship opportunities.
-
-[Portfolio](https://shaurya-malhotra-site.vercel.app/) - [LinkedIn](https://www.linkedin.com/in/shaurya-malhotra-048555367/) - [shauryamalhotra957@gmail.com](mailto:shauryamalhotra957@gmail.com) - [GitHub](https://github.com/shauryamalhotra957-wq)
-
-</div>
+<p align="center">
+  <sub>⚡ "Talk is cheap. Show me the code." — Linus Torvalds</sub>
+</p>
