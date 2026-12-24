@@ -143,5 +143,9 @@ currently: Building practical tools and experimenting across Python, Rust, TypeS
 </p>
 
 <p align="center">
+  <sub>Profile links and image accessibility are verified automatically in CI with <code>node scripts/check-profile.mjs</code>.</sub>
+</p>
+
+<p align="center">
   <sub>⚡ "Talk is cheap. Show me the code." — Linus Torvalds</sub>
 </p>
