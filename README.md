@@ -15,15 +15,6 @@
 
 ---
 
-### Shipped Work
-
-| Project | What it does | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **[fog-assist-web](https://github.com/shauryamalhotra957-wq/fog-assist-web)** | Zero-install iOS Safari WebGL2 PWA for fog contrast assist: 4-pass GLSL Dark Channel Prior & joint bilateral filter, glare roll-off, `256×144` veiled taillight & oncoming-headlight detector, GPS curve alerts, and a draggable corner-snapping mini-map. | `JavaScript` `WebGL2` `GLSL` `PWA` | [Live App](https://shauryamalhotra957-wq.github.io/fog-assist-web/) |
-| **[terminal_game](https://github.com/shauryamalhotra957-wq/terminal_game)** | Cross-platform object-oriented C++ terminal Snake game with abstracted Windows & POSIX console backends, map loader, and automated test suite. | `C++` `OOP` `Make` | [Source](https://github.com/shauryamalhotra957-wq/terminal_game) |
-
----
-
 ### Stack
 
 - **Languages:** Python · C++ · Kotlin · TypeScript · JavaScript · Rust · Dart
