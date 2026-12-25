@@ -8,7 +8,6 @@
   <a href="https://linkedin.com/in/shauryamalhotra957"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=1FC8B8" alt="LinkedIn" /></a>
   <a href="mailto:shauryamalhotra957@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=1FC8B8" alt="Email" /></a>
   <a href="https://github.com/shauryamalhotra957-wq?tab=repositories"><img src="https://img.shields.io/badge/Repositories-111827?style=flat-square&logo=github&logoColor=1FC8B8" alt="GitHub Repositories" /></a>
-  <img src="https://img.shields.io/github/followers/shauryamalhotra957-wq?style=flat-square&color=1FC8B8&labelColor=111827&logo=github" alt="GitHub Followers" />
 </p>
 
 </div>
